@@ -2,7 +2,7 @@ http://oioioi.se/
 
 **Fredrik 2007**
 
-Skulle du inte ha tenta idag? Ne jag kuggade.
+Skulle du inte ha tenta idag? Ne jag kuggade.(meckar med kugghjul/motor)
 
 **Lisa 2010, 2004**
 
