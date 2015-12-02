@@ -13,6 +13,7 @@ csn,nudlar,böcker,kaffe,ketchup,plugga,festa,kugga,tenta,korridor,cykel, skåne
 
 
 **Basse, 2008, 2009**
+
 Allemansrätt = falukorv (tänker att man bara tar en random bild på en falukorv)
 Skål o välkomna! (bild på en matskål)
 Nu måste jag skärpa mig!! (bild på suddig karaktär som tänker)
