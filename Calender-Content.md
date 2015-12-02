@@ -1,6 +1,6 @@
 http://oioioi.se/
 
-Fredrik 2007:****
+Fredrik 2007:
 Skulle du inte ha tenta idag? Ne jag kuggade.
 
 Lisa 2010, 2004
