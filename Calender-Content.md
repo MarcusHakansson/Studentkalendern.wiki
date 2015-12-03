@@ -1,46 +1,45 @@
-http://oioioi.se/
+ Julkalender-skämt
+        Allemansrätt = falukorv (tänker att man bara tar en random bild på en falukorv) 
+1.      Skål o välkomna! (bild på en matskål) 
 
+1. 	Nu måste jag skärpa mig!! (bild på suddig karaktär som tänker) 
 
-**Fredrik 2007**
+1. 	Värm i 60 grader (när man står vertikalt 60 grader mot tvättmaskin) 
 
-Skulle du inte ha tenta idag? Ne jag kuggade.(meckar med kugghjul/motor)
-jag hinner inte käka så jag hoppar över middagen (hoppar över en talrik mat) 
-En helt vanlig fredagskvälls och Johan kryddade på sina historier (häller peppar på en bok)
-Ey oO lets go! gabba gaahha! (feststämning) här var det ett jävla drag! (visar ett fiskedrag)
-Sparkar på en cykel. Någon annan kommer fram o säger Hörredu! Det där är igen sparkcykel!
-Hur var det på mässan? jodå det var bra! jag fick flera nya kontakter (visar en massa elkontakter) 
+1. 	Fin i kanten (bild på person i hörn/kant)
 
-**Lisa 2010, 2004**
+1. 	Pratbubbla: Sluta låtsas som att det regnar. bild: Mitt i centralhallen med paraply.
 
-**Jonatan 2006**
+1. 	pratbubbla: Jag kommer inte in på EDURAM!!! Men hallå din dator är ju PAJ.
 
+1. 	Nu orkar jag inte mer.. Jag klipper till dig. 
 
-csn,nudlar,böcker,kaffe,ketchup,plugga,festa,kugga,tenta,korridor,cykel, skånetrafiken,
+1. 	Får du nå napp? Ja, jag har fått den här fula Gäddan! Bild utanför gäddan
 
+1. 	**Hallå vart är du? Jag sitter och pluggar i orkanen.**
 
-**Basse, 2008, 2009**
+1.      Skulle du inte ha tenta idag? Ne jag kuggade.(meckar med kugghjul/motor) 
 
-Allemansrätt = falukorv (tänker att man bara tar en random bild på en falukorv)
-Skål o välkomna! (bild på en matskål)
-Nu måste jag skärpa mig!! (bild på suddig karaktär som tänker)
-Tvätta i 60 grader (när man står vertikalt 60 grader mot tvättmaskin)
-Fin i kanten (bild på person i hörn/kant)
+1. 	jag hinner inte käka så jag hoppar över middagen (hoppar över en talrik mat)
 
-Marcus
-Det var tre blinda programmerare, men en kunde C. 
+1. 	En helt vanlig fredagskvälls och Johan kryddade på sina historier (häller peppar på en bok)
 
-1. Pratbubbla: Sluta låtsas som att det regnar. 
-bild: Mitt i centralhallen med paraply.
+1. 	Ey oO lets go! gabba gaahha! (feststämning) här var det ett jävla drag! (visar ett fiskedrag)
 
-2. pratbubbla: Jag kommer inte in på EDURAM!!! 
-Men hallå din dator är ju PAJ. 
+1.      Sparkar på en cykel. Någon annan kommer fram o säger Hörredu! Det där är igen sparkcykel!
+        3/12 
 
-3.  Hittade du felet?
-Nä det bara löste sig. 
+1.      Hur var det på mässan? jodå det var bra! jag fick flera nya kontakter (visar en massa elkontakter)
 
-4. Får du nå napp? 
-Ja, jag har fått den här fula Gäddan!
-Bild utanför gäddan 
+1. 	Bullseye (Bild på lussebulle på ögat)
+        4/12
+1. 	Min dator hänger sig hela tiden (dator självmord med snara)
+        3/12
 
-5. Hallå vart är du?
-Jag sitter och pluggar i orkanen.
+1. 	Pannkaka (Bild på pepparkaka på pannan)
+1. 	Tänd till nu för fan! (tänder ett ljus)
+1. 	Nu måste jag gå på muggen (Går på en mugg)
+1. 	Älskar att lyssna på Scooter (örat mot en scooter)
+1. 	Fan vilken het tröja! (grytlappar tar tag i tröjan)
+1.         Ja, det här var ju läskigt (Håller i en läsk)
+1.         Bordslampa (slampa på ett bord)
