@@ -26,5 +26,21 @@ Nu måste jag skärpa mig!! (bild på suddig karaktär som tänker)
 Tvätta i 60 grader (när man står vertikalt 60 grader mot tvättmaskin)
 Fin i kanten (bild på person i hörn/kant)
 
+Marcus
+Det var tre blinda programmerare, men en kunde C. 
 
+1. Pratbubbla: Sluta låtsas som att det regnar. 
+bild: Mitt i centralhallen med paraply.
 
+2. pratbubbla: Jag kommer inte in på EDURAM!!! 
+Men hallå din dator är ju PAJ. 
+
+3.  Hittade du felet?
+Nä det bara löste sig. 
+
+4. Får du nå napp? 
+Ja, jag har fått den här fula Gäddan!
+Bild utanför gäddan 
+
+5. Hallå vart är du?
+Jag sitter och pluggar i orkanen.
