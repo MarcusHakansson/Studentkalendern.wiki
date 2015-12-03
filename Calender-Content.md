@@ -27,19 +27,23 @@
 1. 	Ey oO lets go! gabba gaahha! (feststämning) här var det ett jävla drag! (visar ett fiskedrag)
 
 1.      Sparkar på en cykel. Någon annan kommer fram o säger Hörredu! Det där är igen sparkcykel!
-        3/12 
 
 1.      Hur var det på mässan? jodå det var bra! jag fick flera nya kontakter (visar en massa elkontakter)
 
 1. 	Bullseye (Bild på lussebulle på ögat)
-        4/12
+
 1. 	Min dator hänger sig hela tiden (dator självmord med snara)
-        3/12
 
 1. 	Pannkaka (Bild på pepparkaka på pannan)
+
 1. 	Tänd till nu för fan! (tänder ett ljus)
+
 1. 	Nu måste jag gå på muggen (Går på en mugg)
+
 1. 	Älskar att lyssna på Scooter (örat mot en scooter)
+
 1. 	Fan vilken het tröja! (grytlappar tar tag i tröjan)
-1.         Ja, det här var ju läskigt (Håller i en läsk)
-1.         Bordslampa (slampa på ett bord)
+
+1.      Fan va läskig du är.  (Håller i en läsk)
+
+1.      Bordslampa (slampa på ett bord)
