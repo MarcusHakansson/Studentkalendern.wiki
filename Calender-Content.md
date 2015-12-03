@@ -16,7 +16,7 @@
 
 1. 	Får du nå napp? Ja, jag har fått den här fula Gäddan! Bild utanför gäddan
 
-1. 	**Hallå vart är du? Jag sitter och pluggar i orkanen.**
+1. 	Hallå vart är du? Jag sitter och pluggar i orkanen.
 
 1.      Skulle du inte ha tenta idag? Ne jag kuggade.(meckar med kugghjul/motor) 
 
