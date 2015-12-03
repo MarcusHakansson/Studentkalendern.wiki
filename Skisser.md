@@ -1,2 +1,2 @@
 #SKISSER
-![](https://goo.gl/photos/m9ifNkBdyTeSzRgq7)
+![](https://photos.google.com/photo/AF1QipMmwnYzge9JblUaIFostG-4OzlFdamd7iWIP8uT)
