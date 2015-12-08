@@ -47,3 +47,5 @@
 1.      Fan va läskig du är.  (Håller i en läsk)
 
 1.      Bordslampa (slampa på ett bord)
+
+![bullseye](https://github.com/MarcusHakansson/Studentkalendern/blob/master/Studentkalendern/bilder/BULLSEYE.jpg)
